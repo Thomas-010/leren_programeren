@@ -11,10 +11,12 @@ def main():
 
         verpakking = functions.vraag_verpakking(aantal)
 
-        functions.toon_bestelling(aantal, verpakking)
-
         doorgaan = functions.vraag_nog_een_bestelling()
 
+        
     print(data.BEDANKT)
+    print('-----------------------------------')
+    print(functions.toon_bestelling(aantal, verpakking))
+    print('-----------------------------------')
 
 main()

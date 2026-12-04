@@ -33,7 +33,8 @@ def vraag_verpakking(aantal):
         
 
 def toon_bestelling(aantal, verpakking):
-    print(f'Hier is uw {verpakking} met {aantal} bolletjes vanille ijs.')
+    best = f'Hier is uw {verpakking} met {aantal} bolletjes vanille ijs.'
+    return best
 
 
 def vraag_nog_een_bestelling():

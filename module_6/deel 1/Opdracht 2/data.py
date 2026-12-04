@@ -12,3 +12,9 @@ FOUT_INVOER = 'Sorry dat snap ik niet'
 BEDANKT = 'Bedankt en tot ziens!'
 VRAAG_OPNIEUW = 'Wilt u nog een bestelling plaatsen? (ja/nee) '
 
+PRIJS_BOLLETJE = 1.10
+PRIJS_HOORNTJE = 1.25
+PRIJS_BAKJE = 0.75
+
+BON_TITEL = '---------["Papi Gelato"]---------'
+BON_STREEP = ' ' * 24 + '--------- +'

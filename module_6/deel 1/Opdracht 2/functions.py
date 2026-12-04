@@ -32,11 +32,6 @@ def vraag_verpakking(aantal):
         print(data.FOUT_INVOER)
         
 
-def toon_bestelling(aantal, verpakking):
-    best = f'Hier is uw {verpakking} met {aantal} bolletjes vanille ijs.'
-    return best
-
-
 def vraag_nog_een_bestelling():
     while True:
         antwoord = input(data.VRAAG_OPNIEUW).lower().strip()
@@ -47,6 +42,12 @@ def vraag_nog_een_bestelling():
             return False
 
         print(data.FOUT_INVOER)
-  
 
+def maak_bonregel(naam, aantal, prijs):
+    return f'{naam:<10}{aantal:>5} x €{prijs:>5.2f} = €{aantal * prijs:>6.2f}'
 
+def bereken_totaal(bolletjes, hoorntjes, bakjes):
+    return round(bolletjes * data.PRIJS_BOLLETJE + hoorntjes * data.PRIJS_HOORNTJE + bakjes * data.PRIJS_BAKJE, 2)
+                 
+def maak_totaalregel(totaal):
+    return f'{'Totaal':<24} = €{totaal:>6.2f}'

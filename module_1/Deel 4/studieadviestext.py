@@ -1,3 +1,4 @@
+
 STUDIEDOKTER_TITEL = '''
 *********************** STUDIEADVIES ***********************
 Ik ga jou helpen met jouw opleiding. Jij krijgt een aantal stellingen te zien.

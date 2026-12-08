@@ -10,6 +10,7 @@ def main():
 
     hoorntjes = 0
     bakjes = 0
+    topping_prijs = 0
     doorgaan = True
 
     while doorgaan:
@@ -26,6 +27,9 @@ def main():
         else:
             bakjes += 1
 
+        topping = functions.vraag_topping()
+        topping_prijs += functions.bereken_prijs_bolletje(topping, aantal, verpakking)
+        
         doorgaan = functions.vraag_nog_een_bestelling()
 
     
@@ -43,9 +47,11 @@ def main():
         if aantal > 0:
             print(functions.maak_bonregel(naam, aantal, prijs))
 
-
+    if topping_prijs > 0:
+        print(functions.maak_bedragregel('Topping', topping_prijs))
+        
     print(data.BON_STREEP)
-    print(functions.maak_totaalregel(functions.bereken_totaal(producten)))
+    print(functions.maak_bedragregel('Totaal', functions.bereken_totaal(producten, topping_prijs)))
     print()
     print(data.BEDANKT)
 

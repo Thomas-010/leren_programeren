@@ -87,3 +87,6 @@ def bereken_totaal(producten, topping_prijs):
         totaal += aantal * prijs
 
     return round(totaal, 2)
+
+def wacht_op_enter():
+    input(data.VRAAG_ENTER)

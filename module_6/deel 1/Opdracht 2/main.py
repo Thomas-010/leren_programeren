@@ -1,7 +1,7 @@
 import data
 import functions
 
-def main():
+def bedien_klant():
     print(data.WELKOMSTTEKST)
 
     smaak_aantallen = {}
@@ -54,5 +54,10 @@ def main():
     print(functions.maak_bedragregel('Totaal', functions.bereken_totaal(producten, topping_prijs)))
     print()
     print(data.BEDANKT)
+
+def main():
+    while True:
+        bedien_klant()
+        functions.wacht_op_enter()
 
 main()

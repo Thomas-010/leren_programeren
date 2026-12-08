@@ -4,6 +4,7 @@ VRAAG_AANTAL = 'Hoeveel bolletjes ijs wilt u? '
 VRAAG_SMAAK = 'Welke smaak wilt u voor bolletje nummer {}? A) Aardbei, C) Chocolade, M) Munt, V) Vanille: '
 VRAAG_TOPPING = 'Welke topping wilt u? A) Geen, B) Slagroom, C) Sprinkels, D) Caramel saus: '
 VRAAG_VERPAKKING = 'Wilt u deze {} bolletjes in een hoorntje of een bakje? (hoorntje/bakje) '
+VRAAG_ENTER = '\nDruk op enter voor de volgende klant. '
 
 SMAKEN = {'a': 'Aardbei', 'c': 'Chocolade', 'm': 'Munt', 'v': 'Vanille'}
 TOPPINGS = {'a': 'Geen', 'b': 'Slagroom', 'c': 'Sprinkels', 'd': 'Caramel saus'}

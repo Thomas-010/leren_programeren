@@ -17,14 +17,24 @@ def vraag_aantal_bolletjes():
             print(data.FOUT_INVOER)
 
 
+def vraag_smaak(nummer):
+    while True:
+        keuze = input(data.VRAAG_SMAAK.format(nummer)).lower().strip()
+
+        if keuze in data.SMAKEN:
+            return data.SMAKEN[keuze]
+
+        print(data.FOUT_INVOER)
+
+
 def vraag_verpakking(aantal):
     if aantal >= 4:
-        print(f'Dan krijgt u van mij een bakje met {aantal} bolletjes vanille ijs.')
+        print(f'Dan krijgt u van mij een bakje met {aantal} bolletjes ijs.')
         return 'bakje'
     
     
     while True:
-        verpakking = input(data.VRAAG_VERPAKKING.format(aantal).lower().strip())
+        verpakking = input(data.VRAAG_VERPAKKING.format(aantal)).lower().strip()
 
         if verpakking == 'hoorntje' or verpakking == 'bakje':
             return verpakking
@@ -44,10 +54,16 @@ def vraag_nog_een_bestelling():
         print(data.FOUT_INVOER)
 
 def maak_bonregel(naam, aantal, prijs):
-    return f'{naam:<10}{aantal:>5} x €{prijs:>5.2f} = €{aantal * prijs:>6.2f}'
+    return f'{naam:<14}{aantal:>2} x €{prijs:.2f}   = €{aantal * prijs:.2f}'
 
-def bereken_totaal(bolletjes, hoorntjes, bakjes):
-    return round(bolletjes * data.PRIJS_BOLLETJE + hoorntjes * data.PRIJS_HOORNTJE + bakjes * data.PRIJS_BAKJE, 2)
+def bereken_totaal(producten):
+    totaal = 0
+
+    for naam, aantal, prijs in producten:
+        totaal += aantal * prijs
+
+    return round(totaal, 2)
+   
                  
 def maak_totaalregel(totaal):
-    return f'{'Totaal':<24} = €{totaal:>6.2f}'
+    return f'{'Totaal':<27} = €{totaal:.2f}'

@@ -176,6 +176,7 @@ def bedien_particuliere_klant():
     print(data.BEDANKT)
 
 
+
 def bedien_zakelijke_klant():
     aantal = vraag_aantal_liters()
 
@@ -183,7 +184,18 @@ def bedien_zakelijke_klant():
 
     for nummer in range(1, aantal + 1):
         smaak = vraag_smaak_liter(nummer)
-        producten.append(('Liter ' + smaak, 1, data.PRIJS_LITER))
+
+        gevonden = False
+
+        for index in range(len(producten)):
+            if producten[index][0] == 'Liter ' + smaak:
+                naam, aantal_producten, prijs = producten[index]
+                producten[index] = (naam, aantal_producten + 1, prijs)
+                gevonden = True
+                break
+
+        if not gevonden:
+            producten.append(('Liter ' + smaak, 1, data.PRIJS_LITER))
 
     totaal = bereken_totaal(producten, 0)
     btw = bereken_btw_inclusief(totaal)

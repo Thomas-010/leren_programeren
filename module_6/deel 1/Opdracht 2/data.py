@@ -19,7 +19,7 @@ MAX_LITERS = 20
 MIN_LITERS = 1
 
 FOUT_GROOT = 'Sorry, zulke grote bakken hebben wij helaas niet!'
-FOUT_INVOER = 'Sorry dat snap ik niet..........'
+FOUT_INVOER = 'Sorry dat is geen optie die we aanbieden..'
 
 BEDANKT = 'Bedankt en tot ziens!'
 VRAAG_OPNIEUW = 'Wilt u nog een bestelling plaatsen? (ja/nee) '

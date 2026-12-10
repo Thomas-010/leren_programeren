@@ -1,4 +1,4 @@
-WELKOMSTTEKST = 'Welkom bij Papi Gelato je mag alle smaken kiezen zolang het maar ijs is.'
+WELKOMSTTEKST = 'Welkom bij Papi Gelato'
 
 VRAAG_PARTI_ZAKKLANT = 'Bent u 1) een particuliere klant of 2) een zakelijke klant?'
 VRAAG_AANTAL = 'Hoeveel bolletjes ijs wilt u? '

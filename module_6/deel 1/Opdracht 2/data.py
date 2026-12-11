@@ -24,7 +24,7 @@ FOUT_INVOER = 'Sorry dat is geen optie die we aanbieden..'
 BEDANKT = 'Bedankt en tot ziens!'
 VRAAG_OPNIEUW = 'Wilt u nog een bestelling plaatsen? (ja/nee) '
 
-PRIJS_BOLLETJE = 1.10
+PRIJS_BOLLETJE = 0.95
 PRIJS_HOORNTJE = 1.25
 PRIJS_BAKJE = 0.75
 PRIJS_LITER = 9.80

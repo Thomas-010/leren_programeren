@@ -3,14 +3,14 @@ WELKOMSTTEKST = 'Welkom bij Papi Gelato'
 VRAAG_PARTI_ZAKKLANT = 'Bent u 1) een particuliere klant of 2) een zakelijke klant?'
 VRAAG_AANTAL = 'Hoeveel bolletjes ijs wilt u? '
 VRAAG_AANTAL_LITERS = 'Hoeveel liter ijs wilt u? '
-VRAAG_SMAAK_LITER = 'Welke smaak wilt u voor liter nummer {}? A) Aardbei, C) Chocolade, M) Munt, V) Vanille: '
-VRAAG_SMAAK = 'Welke smaak wilt u voor bolletje nummer {}? A) Aardbei, C) Chocolade, M) Munt, V) Vanille: '
+VRAAG_SMAAK_LITER = 'Welke smaak wilt u voor liter nummer {}? A) Aardbei, C) Chocolade, V) Vanille: '
+VRAAG_SMAAK = 'Welke smaak wilt u voor bolletje nummer {}? A) Aardbei, C) Chocolade, V) Vanille: '
 VRAAG_TOPPING = 'Welke topping wilt u? A) Geen, B) Slagroom, C) Sprinkels, D) Caramel saus: '
 VRAAG_VERPAKKING = 'Wilt u deze {} bolletjes in een hoorntje of een bakje? (hoorntje/bakje) '
 VRAAG_ENTER = '\nDruk op enter voor de volgende klant. '
 
 KLANTEN = {'1': 'Particulier', '2': 'Zakelijk'}
-SMAKEN = {'a': 'Aardbei', 'c': 'Chocolade', 'm': 'Munt', 'v': 'Vanille'}
+SMAKEN = {'a': 'Aardbei', 'c': 'Chocolade','v': 'Vanille'}
 TOPPINGS = {'a': 'Geen', 'b': 'Slagroom', 'c': 'Sprinkels', 'd': 'Caramel saus'}
 
 MAX_BOLLETJES = 8

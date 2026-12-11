@@ -33,7 +33,7 @@ PRIJS_SPRINKELS = 0.30
 PRIJS_SAUS_HOORNTJE = 0.60
 PRIJS_SAUS_BAKJE = 0.90
 
-BTW_PERCENTAGE = 9
+BTW_PERCENTAGE = 6
 
 BON_TITEL = '---------["Papi Gelato"]---------'
 BON_STREEP = ' ' * 27 + '-------- +'
